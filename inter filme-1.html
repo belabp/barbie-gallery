@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>assistir barbiegallery✨</title> <!--titulo que vai ficar na aba-->
+    <link rel="stylesheet" href="estilo.css"> <!-- Importaa classe do css -->
+
+    <!--como nas classes com os filmes e informações foram feitos poucos ajustes fizemos o CSS junto ao html (esse CSS muda apenas essa classe)-->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            /* Define a fonte principal da página */
+            margin: 20px;
+            /* Espaçamento externo do corpo da página */
+            background-color: #c5075922;
+            /* Cor de fundo */
+        }
+
+        .detalhes-filme {
+            display: flex;
+            /* Organiza os elementos em linha (horizontal) */
+            align-items: stretch;
+            /* faz com que as duas colunas no caso .video e .info filme tenham o mesmo tamanho verticalmente, mesmo que alguma tenha mais conteúdo */
+            gap: 20px;
+            /* Espaçamento entre os elementos */
+
+        }
+
+        .video {
+            flex: 1;
+            /* Faz a área do vídeo ocupar o espaço restante disponível */
+        }
+
+        .separador-vertical {
+            width: 2px;
+            /* espessura da linha */
+            background-color: #c5075a;
+            /* cor da linha */
+            ;
+        }
+
+        .info-filme {
+            display: flex;
+            /* Layout em coluna */
+            flex-direction: column;
+            /* Organiza verticalmente os itens dentro */
+            max-width: 400px;
+            /* Largura máxima para essa seção */
+        }
+
+        .sinopse {
+            margin-top: 20px;
+            /* Espaço acima da sinopse */
+        }
+
+        h1 {
+            text-align: left;
+            /* Alinha o título à esquerda */
+            margin-bottom: 50px;
+            /* Espaço abaixo do título principal */
+            margin-top: auto;
+            /* Tenta ajustar a margem superior automaticamente */
+            color: #c5075a;
+            /* cor de todas as h1*/
+        }
+
+        h2 {
+            color: #c5075a;
+            /* cor de todas as h2*/
+        }
+
+        .info-filme img {
+            border-radius: 10px;
+            /* Bordas arredondadas na imagem da capa */
+        }
+
+        p {
+            color: #c50759ca;
+            /* cor de todos os parágrafos */
+        }
+
+        .video iframe {
+            border-radius: 10px;
+            /* Bordas arredondadas no player de vídeo */
+        }
+
+        h4 {
+            color: #c5075993;
+            /* cor de todos os h4 */
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1><u>BARBIEGALLERY</u><span>✨</span></h1>
+
+
+    <div class="detalhes-filme">
+        <div class="info-filme"> <!-- Informações do filme -->
+            <img src="https://media.fstatic.com/_yq_0ZCCc6M2zEqg4UPgaMDfFRg=/322x478/smart/filters:format(webp)/media/movies/covers/2011/06/153cf4dafa430dcfd40711d321771377.jpg"
+                width="300px" alt="Capa do Filme 1"> <!--imagem do filme-->
+            <h4>Barbie, a Estrela do Rock (1987)</h4> <!--titulo do filme-->
+            <div class="sinopse">
+                <h2>Sinopse</h2>
+                <p>
+                    Barbie, a sensação do rock, e seu grupo The Rockers, adorado por todos, decidem fazer algo que
+                    nenhum grupo fez antes: dar um concerto de rock de caridade no espaço sideral.
+                </p>
+            </div>
+        </div>
+
+        <div class="separador-vertical"></div> <!-- Linha vertical de separação -->
+
+        <div class="video">
+            <h2>Assista aqui <span>👇🏽</span></h2>
+            <iframe width="900" height="500"
+                src="https://drive.google.com/file/d/17X7Hw1j1SZg5V5VaXSCUNssqrdsNcp-b/preview" title="filme"
+                frameborder="0" allowfullscreen allow="autoplay"></iframe> <!--link de incorporação do filme -->
+        </div>
+    </div>
+
+    <p style="text-align: right;">S.I.S | INFO 2023.1 <span>💖</span></p> <!--rodapé do site-->
+</body>
+
+</html>
